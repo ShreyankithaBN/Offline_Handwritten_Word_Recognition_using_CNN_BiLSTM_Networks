@@ -1,0 +1,1 @@
+# Offline_Handwritten_Word_Recognition_using_CNN_BiLSTM_Networks
